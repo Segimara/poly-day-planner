@@ -1,0 +1,26 @@
+.time-circle {
+  width: 100%;
+  max-width: 280px;
+  margin: 1em auto;
+}
+
+.time-circle path {
+  fill: none;
+  stroke-width: 14;
+  stroke: var(--color-base-40);
+  cursor: pointer;
+  transition: stroke-width 0.15s ease;
+}
+
+.time-circle path.pending {
+  stroke: var(--color-accent);
+}
+
+.time-circle path.done {
+  stroke: var(--color-base-30);
+  opacity: 0.6;
+}
+
+.time-circle path:hover {
+  stroke-width: 18;
+}
